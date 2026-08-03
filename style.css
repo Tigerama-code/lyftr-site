@@ -1,0 +1,119 @@
+/* Lyftr site — shared by index, privacy and support.
+   Palette matches the app (css/styles.css). Self-contained, no fonts fetched. */
+
+:root {
+  --bg: #0e1116;
+  --bg-raise: #161b22;
+  --line: #262e3a;
+  --text: #e6edf3;
+  --dim: #9aa7b4;
+  --accent: #3fb27a;
+  --good: #7ee787;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 0 60px;
+  background: linear-gradient(180deg, #1b2029 0%, #0e1116 480px) var(--bg);
+  color: var(--text);
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap { max-width: 720px; margin: 0 auto; padding: 0 22px; }
+
+/* ---------- header ---------- */
+
+.head { padding-top: 56px; padding-bottom: 8px; }
+.mark { display: block; }
+h1 {
+  margin: 18px 0 4px;
+  font-size: 2.1rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.tagline { margin: 0; color: var(--dim); font-size: 1.05rem; }
+
+/* ---------- type ---------- */
+
+h2 {
+  margin: 38px 0 10px;
+  font-size: 1.2rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+h3 { margin: 26px 0 6px; font-size: 1rem; font-weight: 620; }
+p { margin: 0 0 14px; }
+.lead { font-size: 1.08rem; color: var(--text); margin-top: 26px; }
+ul { padding-left: 20px; margin: 0 0 14px; }
+li { margin-bottom: 7px; }
+strong { font-weight: 640; }
+code {
+  background: var(--bg-raise);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 1px 6px;
+  font-size: 0.9em;
+}
+
+a { color: var(--good); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ---------- cards ---------- */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+  margin: 30px 0 10px;
+}
+.card {
+  display: block;
+  padding: 18px 20px;
+  background: var(--bg-raise);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--text);
+  transition: border-color .12s;
+}
+.card:hover { border-color: var(--accent); text-decoration: none; }
+.card h2 { margin: 0 0 5px; font-size: 1.05rem; color: var(--accent); }
+.card p { margin: 0; color: var(--dim); font-size: 0.93rem; }
+
+/* ---------- misc ---------- */
+
+.back {
+  display: inline-block;
+  margin: 30px 0 0;
+  color: var(--dim);
+  font-size: 0.92rem;
+}
+.updated { color: var(--dim); font-size: 0.92rem; margin-top: -6px; }
+.small { font-size: 0.88rem; color: var(--dim); }
+
+.callout {
+  background: var(--bg-raise);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  padding: 14px 18px;
+  margin: 20px 0;
+}
+.callout p:last-child { margin-bottom: 0; }
+
+.foot {
+  margin-top: 52px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  color: var(--dim);
+  font-size: 0.93rem;
+}
+.foot p { margin: 0 0 6px; }
+
+@media (max-width: 520px) {
+  .head { padding-top: 38px; }
+  h1 { font-size: 1.8rem; }
+}
